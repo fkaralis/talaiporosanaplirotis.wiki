@@ -231,3 +231,4 @@ suffix var in crawler no longer global, the rest (log, links, tables) too much f
 fixed issues 6 (remove project info from history) and 8 (split commit)    
 Added a few usage checks   
 started Wiki   
+TODO first 6 commits obsolete

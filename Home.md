@@ -1,30 +1,23 @@
 12/10/2016
 ----------
-finished chapter 12 od python for all
+finished chapter 12 od python for all  
+about networking  
+remembered urllib  
+re  
+beautifulsoup  
+>> read documentation of beautiful soup    
 
-about networking
-
-remembered urllib
-
-re
-
-beautifulsoup
-
->> read documentation of beautiful soup
-
-myurllink2img.py:
-
-tried downloading images from in.gr
-
+myurllink2img.py:  
+tried downloading images from in.gr  
 rejected error 503 no automated access  
-
->> requests library better! 
+>> requests library better!     
 
 <-- time for requests
 
 13/10/2016
 ----------
->>> xls με requests:
+>>> xls με requests:  
+
 import requests, os
 import http.client
 
@@ -36,83 +29,63 @@ resp = requests.get(url)
 with open('test.xls', 'wb') as output:
     output.write(resp.content)
 
->>> DONE -> 17/10/2016
+>>> DONE -> 17/10/2016    
 
+>>> επαιξα με requests na κανω τα ιδια οπως και urllib    
 
->>> επαιξα με requests na κανω τα ιδια οπως και urllib
+>>> project oriented, πίνακες χειρονακτικά σε βάση δικιά μου ή crawilng κάθε φορά    
 
->>> project oriented, πίνακες χειρονακτικά σε βάση δικιά μου ή crawilng κάθε φορά 
+>>> ok requests to get images from first page of site: requests2img   
 
->>> ok requests to get images from first page of site: requests2img
+>>  na ginei crawler ? telospantwn   
 
->>  na ginei crawler ? telospantwn
-
->> requests docs!
+>> requests docs!   
 
 17/10/2016
 ----------
 >>>> Started crawler.py MOVED to main folder
 
-OK for xls
-
+OK for xls  
 work html
 
 >>> xls to sqlite???
 
 19/10/2016
 ----------
-crawler still missing 
-
-    πίνακες zero Προϋπηρεσίας με ίδιο όνομα
-
+crawler still missing   
+    πίνακες zero Προϋπηρεσίας με ίδιο όνομα   
     πίνακες σε html
 
->> μήπως script run ξεχωριστά για κάθε χρονιά; τελικά save time
+>> μήπως script run ξεχωριστά για κάθε χρονιά; τελικά save time    
 
-αν αυτόματα:
-
+αν αυτόματα:    
     να γίνεται νέος φάκελος (manual?) πφφφ
 
 -*-*-*-
 ΚΩΔΙΚΟΠΟΙΗΣΗ 
 -*-*-*-
 
-date: yyyymmddl  (l = a,b,c... μία φορά) 
-
-main_folder/category(/date)/(category/date/)filename.(xls/html)
-
+date: yyyymmddl  (l = a,b,c... μία φορά)   
+main_folder/category(/date)/(category/date/)filename.(xls/html)   
 main_folder = 2016-2017, 2015-2016 ..
 
-categories:
-
-    kataggelia_16, 15, 14 
-
-    diagrafentes_16
-
-    eniaios(p/d)_(zero_)2016 .. 2007 .. 2005
-
-    mousika_(orom_)2016 .. 2007 .. 2005
-
-    pe73_2016  Μειονοτικού Προγράμματος Μειονοτικών Σχολείων Πρωτοβάθμιας Εκπαίδευσης Θράκης
-    avlonas_2016
-
+categories:   
+    kataggelia_16, 15, 14    
+    diagrafentes_16   
+    eniaios(p/d)_(zero_)2016 .. 2007 .. 2005   
+    mousika_(orom_)2016 .. 2007 .. 2005   
+    pe73_2016  Μειονοτικού Προγράμματος Μειονοτικών Σχολείων Πρωτοβάθμιας Εκπαίδευσης Θράκης    
+    avlonas_2016   
     eniaios_smea_anap_16, 15, 14
 
 
-2013-2014
-
-    eniaoidior_13 ΠΙΝΑΚΕΣ ΔΙΟΡΙΣΜΩΝ
-
-        eniaios40_2013
-
-        eikositetramino2013
-
-        triantamino_2013
-
-    orosmisthioi_2013 ... 2009, 2008, 2007
-
-    eniaios_smea_anap_13_(A/B), 12, 11
-
+2013-2014   
+    eniaoidior_13 ΠΙΝΑΚΕΣ ΔΙΟΡΙΣΜΩΝ    
+        eniaios40_2013   
+        eikositetramino2013   
+        triantamino_2013    
+    orosmisthioi_2013 ... 2009, 2008, 2007   
+    eniaios_smea_anap_13_(A/B), 12, 11    
         /date/ENIAIOS_SMEA_ANAP_13_(normal/braille/noimatiki/brailleNoimatiki)_(A/B)
      
    

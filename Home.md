@@ -232,3 +232,4 @@ fixed issues 6 (remove project info from history) and 8 (split commit)
 Added a few usage checks   
 started Wiki   
 TODO first 6 commits obsolete
+>> Rebase Hell.. hope ok now

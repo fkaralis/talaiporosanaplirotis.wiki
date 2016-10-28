@@ -1,1 +1,1 @@
-Sidebare here
+Sidebar here

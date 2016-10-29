@@ -1,52 +1,102 @@
-12/10/2016
+28/10/2016
 ----------
-finished chapter 12 od python for all  
-about networking  
-remembered urllib  
-re  
-beautifulsoup  
->> read documentation of beautiful soup    
+Parser class    
+deleted branches: globalsrid and modules     
 
-myurllink2img.py:  
-tried downloading images from in.gr  
-rejected error 503 no automated access  
->> requests library better!     
-
-<-- time for requests
-
-13/10/2016
+27/10/2016
 ----------
->>> xls με requests:  
+suffix var in crawler no longer global, the rest (log, links, tables) too much for now    
+fixed issues 6 (remove project info from history) and 8 (split commit)    
+Added a few usage checks   
+started Wiki   
+TODO first 6 commits obsolete Done
+>> Rebase Hell.. hope ok now
 
-`import requests, os`
-`import http.client`
-`http.client.HTTPConnection._http_vsn = 10`
-`http.client.HTTPConnection._http_vsn_str = 'HTTP/1.0'`
-`url="http://...xls"`
-`resp = requests.get(url)`
-`with open('test.xls', 'wb') as output:`
-    `output.write(resp.content)`  
-
->>> DONE -> 17/10/2016    
-
->>> επαιξα με requests na κανω τα ιδια οπως και urllib    
-
->>> project oriented, πίνακες χειρονακτικά σε βάση δικιά μου ή crawilng κάθε φορά    
-
->>> ok requests to get images from first page of site: requests2img   
-
->>  na ginei crawler ? telospantwn   
-
->> requests docs!   
-
-17/10/2016
+26/10/2016
 ----------
->>>> Started crawler.py MOVED to main folder
+globals no more    
+rearranged git tracking   
 
-OK for xls  
-work html
+25/10/2016
+----------
+deleted/untracked data and polished remote history    
+.gitignore   
+https://rtyley.github.io/bfg-repo-cleaner/    
+https://git-scm.com/book/en/v2/Git-Tools-Rewriting-History   
 
->>> xls to sqlite???
+24/10/2016
+----------
+pmav99   
+
+23/10/2016
+----------
+categories.xls    
+http://e-aitisi.sch.gr/triantamino_07/index.html --> 2016 index !    
+
+22/10/2016
+----------
+modules using globalvars.py    
+comparing logs...OK  
+
+21/10/2016
+----------
+2010 OK    
+
+http://e-aitisi.sch.gr/eniaios_smea_orom_11_B/index.html     
+= http://e-aitisi.sch.gr/index2013.html    
+
+2011 OK    
+2012 ΟΚ    
+2013,14,15 OK    
+2016 OK   
+
+20/10/2016
+----------
+        
+VERSION 1 build links list (created before 'for') & json 
+     
+        
+        href = tag.get('href')
+        
+        #create dict for link
+        link = {
+            'link_url': url + '/' + href,
+            'text' : tag.string,
+        }
+        
+        # add link to links list 
+        links.append(link)
+    
+    print(links)
+    print(json.dumps(links, sort_keys=True, indent=4))
+
+
+    d = {"name":"links",
+         "children": links}
+    j = json.dumps(d, sort_keys=True, indent=4)
+    with open('links.json', 'w') as fp:
+        json.dump(j, f
+ p)
+     
+
+DOWNLOAD XLS
+
+    if any(url.endswith(x) for x in filetypes):
+        print('--xcel:', url, tag.contents)
+        
+        filename = url.rsplit('/')[-1]
+        if not os.path.isfile(filename):
+            response = requests.get(url)
+            with open(filename, 'wb') as output:
+                output.write(response.content)
+            print('Downloaded')
+        else: 
+            print('Already the
+re')
+
+crawler checked from 2003-2004 up to 2009-2010    
+DONE run arg from command line    
+ΤΟΔΟ text in soup OK    
 
 19/10/2016
 ----------
@@ -139,97 +189,52 @@ categories:
     
 -*-*-*-
 
-20/10/2016
+17/10/2016
 ----------
-        
-VERSION 1 build links list (created before 'for') & json 
-     
-        
-        href = tag.get('href')
-        
-        #create dict for link
-        link = {
-            'link_url': url + '/' + href,
-            'text' : tag.string,
-        }
-        
-        # add link to links list 
-        links.append(link)
-    
-    print(links)
-    print(json.dumps(links, sort_keys=True, indent=4))
+>>>> Started crawler.py MOVED to main folder
 
+OK for xls  
+work html
 
-    d = {"name":"links",
-         "children": links}
-    j = json.dumps(d, sort_keys=True, indent=4)
-    with open('links.json', 'w') as fp:
-        json.dump(j, f
- p)
-     
+>>> xls to sqlite???
 
-DOWNLOAD XLS
-
-    if any(url.endswith(x) for x in filetypes):
-        print('--xcel:', url, tag.contents)
-        
-        filename = url.rsplit('/')[-1]
-        if not os.path.isfile(filename):
-            response = requests.get(url)
-            with open(filename, 'wb') as output:
-                output.write(response.content)
-            print('Downloaded')
-        else: 
-            print('Already the
-re')
-
-crawler checked from 2003-2004 up to 2009-2010    
-DONE run arg from command line    
-ΤΟΔΟ text in soup OK    
-    
-21/10/2016
+13/10/2016
 ----------
-2010 OK    
+>>> xls με requests:  
 
-http://e-aitisi.sch.gr/eniaios_smea_orom_11_B/index.html     
-= http://e-aitisi.sch.gr/index2013.html    
+`import requests, os`
+`import http.client`
+`http.client.HTTPConnection._http_vsn = 10`
+`http.client.HTTPConnection._http_vsn_str = 'HTTP/1.0'`
+`url="http://...xls"`
+`resp = requests.get(url)`
+`with open('test.xls', 'wb') as output:`
+    `output.write(resp.content)`  
 
-2011 OK    
-2012 ΟΚ    
-2013,14,15 OK    
-2016 OK    
+>>> DONE -> 17/10/2016    
 
-22/10/2016
+>>> επαιξα με requests na κανω τα ιδια οπως και urllib    
+
+>>> project oriented, πίνακες χειρονακτικά σε βάση δικιά μου ή crawilng κάθε φορά    
+
+>>> ok requests to get images from first page of site: requests2img   
+
+>>  na ginei crawler ? telospantwn   
+
+>> requests docs!   
+
+12/10/2016
 ----------
-modules using globalvars.py    
-comparing logs...OK    
+finished chapter 12 od python for all  
+about networking  
+remembered urllib  
+re  
+beautifulsoup  
+>> read documentation of beautiful soup    
 
-23/10/2016
-----------
-categories.xls    
-http://e-aitisi.sch.gr/triantamino_07/index.html --> 2016 index !    
+myurllink2img.py:  
+tried downloading images from in.gr  
+rejected error 503 no automated access  
+>> requests library better!     
 
-24/10/2016
-----------
-pmav99    
-
-25/10/2016
-----------
-deleted/untracked data and polished remote history    
-.gitignore   
-https://rtyley.github.io/bfg-repo-cleaner/    
-https://git-scm.com/book/en/v2/Git-Tools-Rewriting-History    
-
-26/10/2016
-----------
-globals no more    
-rearranged git tracking    
-
-27/10/2016
-----------
-suffix var in crawler no longer global, the rest (log, links, tables) too much for now    
-fixed issues 6 (remove project info from history) and 8 (split commit)    
-Added a few usage checks   
-started Wiki   
-TODO first 6 commits obsolete Done
->> Rebase Hell.. hope ok now
+<-- time for requests

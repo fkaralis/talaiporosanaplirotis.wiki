@@ -1,3 +1,9 @@
+30/10/2016
+----------
+Installed sqlalchemy     
+checked out pmav's foivos.py --> db     
+tutorial: http://pythoncentral.io/introductory-tutorial-python-sqlalchemy/     
+
 28/10/2016
 ----------
 Parser class    

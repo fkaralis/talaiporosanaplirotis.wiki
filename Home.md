@@ -2,10 +2,10 @@
 ----------
 Installed sqlalchemy     
 checked out (regular colloquial, non git terminology) pmav's foivos.py --> db     
-tutorial: http://pythoncentral.io/introductory-tutorial-python-sqlalchemy/  
+tutorial: http://pythoncentral.io/introductory-tutorial-python-sqlalchemy/ (ok)   
 Updated [README.md](https://github.com/fkaralis/talaiporosanaplirotis/blob/master/README.md)   
-tutorials: http://docs.sqlalchemy.org/en/latest/orm/backref.html  
-http://docs.sqlalchemy.org/en/latest/orm/session.html
+tutorials: http://docs.sqlalchemy.org/en/latest/orm/backref.html (ok)   
+http://docs.sqlalchemy.org/en/latest/orm/session.html   
 
 28/10/2016
 ----------

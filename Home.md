@@ -1,7 +1,7 @@
 30/10/2016
 ----------
 Installed sqlalchemy     
-checked out pmav's foivos.py --> db     
+checked out (regular colloquial, non git terminology) pmav's foivos.py --> db     
 tutorial: http://pythoncentral.io/introductory-tutorial-python-sqlalchemy/  
 Updated [README.md](https://github.com/fkaralis/talaiporosanaplirotis/blob/master/README.md)     
 

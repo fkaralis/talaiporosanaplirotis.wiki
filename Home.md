@@ -2,11 +2,12 @@
 ----------
 Installed sqlalchemy     
 checked out pmav's foivos.py --> db     
-tutorial: http://pythoncentral.io/introductory-tutorial-python-sqlalchemy/     
+tutorial: http://pythoncentral.io/introductory-tutorial-python-sqlalchemy/  
+Updated [README.md](https://github.com/fkaralis/talaiporosanaplirotis/blob/master/README.md)     
 
 28/10/2016
 ----------
-Parser class    
+[Parser class](https://github.com/fkaralis/talaiporosanaplirotis/blob/master/parser.py)    
 deleted branches: globalsrid and modules     
 
 27/10/2016

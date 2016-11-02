@@ -1,8 +1,7 @@
 3/11/2016
 ---------
-parser.py to download xls   
-new methods: download_table, find_kathgoria   
-mapped all categories   
+Parser starts downloading -- tested only 2016 (not all..)   
+new methods: download_table, find_kathgoria (mapped all categories from excel)      
 no need for other filetypes but just in case:     
 
         filetypes = ['.xls', '.xlsx', '.csv']

@@ -1,8 +1,8 @@
 3/11/2016
 ---------
 Parser starts downloading -- tested only 2016 (not all..)   
-new methods: download_table, find_kathgoria (mapped all categories from excel)      
-no need for other filetypes but just in case:     
+- new methods: download_table, find_kathgoria (mapped all categories from excel)      
+- no need for other filetypes but just in case:     
 
         filetypes = ['.xls', '.xlsx', '.csv']
     
@@ -147,9 +147,9 @@ categories:
 
 2013-2014   
 * eniaoidior_13 ΠΙΝΑΚΕΣ ΔΙΟΡΙΣΜΩΝ    
-*   *  eniaios40_2013   
-*   *  eikositetramino2013   
-*   *  triantamino_2013    
+ *  eniaios40_2013   
+ *  eikositetramino2013   
+ *  triantamino_2013    
 * orosmisthioi_2013 ... 2009, 2008, 2007   
 * eniaios_smea_anap_13_(A/B), 12, 11    
 *   * /date/ENIAIOS_SMEA_ANAP_13_(normal/braille/noimatiki/brailleNoimatiki)_(A/B)
@@ -179,9 +179,9 @@ categories:
   
 2008   
 * eniaios_smea_anap_08    
-*   *   (normal/Braille/Noimatiki)_(A/B)    
+ *   (normal/Braille/Noimatiki)_(A/B)    
 *     smea_oromisthioi_2008    
-*   *   (normal/Braille/Noimatiki)_(A/B)   
+ *   (normal/Braille/Noimatiki)_(A/B)   
 
 
 2007   
@@ -198,12 +198,12 @@ categories:
 
 2004    
 *    eniaios(p/d)_2004 μόνο   
-*   *    pinakes(AB/C)(/PLIROFORIKH_D-E.html)       
+ *    pinakes(AB/C)(/PLIROFORIKH_D-E.html)       
 
 
 2003    
 *     eniaios_(a/b)thmias_2003   
-* * pinakes(AB/G)/html(/PLIROFORIKH_D-E.html)       
+ * pinakes(AB/G)/html(/PLIROFORIKH_D-E.html)       
     
 -*-*-*-
 

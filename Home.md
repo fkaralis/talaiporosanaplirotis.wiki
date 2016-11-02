@@ -1,3 +1,13 @@
+3/11/2016
+---------
+parser.py to download xls   
+no need for other filetypes but just in case:     
+
+        filetypes = ['.xls', '.xlsx', '.csv']
+    
+        if any(url.endswith(x) for x in filetypes):
+
+
 30/10/2016
 ----------
 Installed sqlalchemy     

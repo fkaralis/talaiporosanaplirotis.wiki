@@ -84,8 +84,7 @@ VERSION 1 build links list (created before 'for') & json
          "children": links}
     j = json.dumps(d, sort_keys=True, indent=4)
     with open('links.json', 'w') as fp:
-        json.dump(j, f
- p)
+        json.dump(j, fp)    
      
 
 DOWNLOAD XLS
@@ -100,8 +99,7 @@ DOWNLOAD XLS
                 output.write(response.content)
             print('Downloaded')
         else: 
-            print('Already the
-re')
+            print('Already there')    
 
 crawler checked from 2003-2004 up to 2009-2010    
 DONE run arg from command line    

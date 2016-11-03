@@ -1,5 +1,12 @@
 3/11/2016
 ---------
+Polished db_init    
+Using sqlite for inserting in DB from Parser..sqlalchemy too complicated at the moment     
+Filling in tables EXCEPT Pinakas (TODO look up query select from other tables where etc)    
+
+
+2/11/2016
+---------
 Parser starts downloading -- tested only 2016 (not all..)   
 - new methods: download_table, find_kathgoria (mapped all categories from excel)      
 - no need for other filetypes but just in case:     

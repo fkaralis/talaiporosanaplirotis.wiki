@@ -1,8 +1,8 @@
 3/11/2016
 ---------
 Polished db_init    
-Using sqlite for inserting in DB from Parser..sqlalchemy too complicated at the moment     
-Filling in tables EXCEPT Pinakas (TODO look up query select from other tables where etc)    
+Using sqlite for inserting in DB from Parser.TODO check this tutorial again for sqlalchemy http://pythoncentral.io/introductory-tutorial-python-sqlalchemy/         
+Filling in tables EXCEPT Pinakas     
 
 
 2/11/2016

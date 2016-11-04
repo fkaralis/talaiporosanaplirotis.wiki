@@ -1,3 +1,10 @@
+4/11/2016
+---------
+parser.py downloads and DB ok (sqlalchemy, now). tested 2016 only    
+TODO eidikothtes ignore kataggelia etc    
+TODO date pinaka real date ???  
+
+
 3/11/2016
 ---------
 Polished db_init    

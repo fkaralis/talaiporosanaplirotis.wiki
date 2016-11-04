@@ -1,9 +1,9 @@
 4/11/2016
 ---------
 parser.py downloads and DB ok (sqlalchemy, now). tested 2016 only    
+added Hmeromhnia.real_hmeromhnia, Pinakas.url_pinaka   
 TODO eidikothtes ignore kataggelia etc    
-TODO date pinaka real date ???  
-
+TODO script timing??    
 
 3/11/2016
 ---------

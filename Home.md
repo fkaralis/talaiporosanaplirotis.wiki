@@ -1,3 +1,10 @@
+6/11/2016
+---------
+parser now ignores html tables (due to size!), downloads only gz. Tables exist in both formats, or only gz-- or only xls(x)   
+hmermhnia fix, if in other format yyyymmdd(a/b), or position in path    
+tested and downloaded 2016-2017 and 2015-2016 so far    
+
+
 4/11/2016
 ---------
 parser.py downloads and DB ok (sqlalchemy, now). tested 2016 only    

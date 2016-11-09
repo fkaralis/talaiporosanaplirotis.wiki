@@ -1,3 +1,8 @@
+7/11/2016
+---------
+tested 2014-15. fixed parser eidikothta for oromisthioi_defterovathmias (filename: perioxes)   
+
+
 6/11/2016
 ---------
 parser now ignores html tables (due to size!), downloads only gz. (tables in e-aitisi exist in both formats, or only gz, or only xls(x))   

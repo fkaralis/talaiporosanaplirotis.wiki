@@ -1,6 +1,7 @@
 7/11/2016
 ---------
-tested 2014-15. fixed parser eidikothta for oromisthioi_defterovathmias (filename: perioxes)   
+tested 2014-15. fixed parser eidikothta for oromisthioi_defterovathmias (filename: perioxes)  
+tested 2013-14. Parser parse_link download html table if eniaioidior     
 
 
 6/11/2016

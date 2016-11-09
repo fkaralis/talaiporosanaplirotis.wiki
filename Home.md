@@ -2,6 +2,7 @@
 ---------
 tested 2014-15. fixed parser eidikothta for oromisthioi_defterovathmias (filename: perioxes)  
 tested 2013-14. Parser parse_link download html table if eniaioidior     
+testing 2012-13. Parser sownloads htmls. Moved data to external. To continue from eniaiosd_2012, exclude previous.   
 
 
 6/11/2016

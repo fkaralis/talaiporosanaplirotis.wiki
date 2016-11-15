@@ -1,3 +1,9 @@
+15/11/2016
+----------
+Polished code: removed trailing whitespaces, unnecesaary imports   
+pareser.py Fixed hmeromhnia loop    
+
+
 7/11/2016
 ---------
 tested 2014-15. fixed parser eidikothta for oromisthioi_defterovathmias (filename: perioxes)  

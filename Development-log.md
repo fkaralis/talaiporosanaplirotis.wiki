@@ -1,5 +1,3 @@
-# Development log
-
 7/11/2016
 ---------
 tested 2014-15. fixed parser eidikothta for oromisthioi_defterovathmias (filename: perioxes)  

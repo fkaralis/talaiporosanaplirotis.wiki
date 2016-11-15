@@ -1,6 +1,6 @@
 15/11/2016
 ----------
-Polished code: removed trailing whitespaces, unnecesaary imports   
+Polished code: removed trailing whitespaces, unnecessary imports   
 pareser.py Fixed hmeromhnia loop    
 
 

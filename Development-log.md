@@ -1,3 +1,9 @@
+16/11/2016
+----------
+Code polish parser.py 2012 html only tables loop    
+Downloaded 2012-2013   
+
+
 15/11/2016
 ----------
 Polished code: removed trailing whitespaces, unnecessary imports   

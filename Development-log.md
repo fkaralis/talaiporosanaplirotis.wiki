@@ -1,7 +1,7 @@
 16/11/2016
 ----------
 Code polish parser.py 2012 html only tables loop    
-Downloaded 2012-2013   
+Downloaded 2012-2013 and 2011-2012    
 
 
 15/11/2016

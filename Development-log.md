@@ -1,3 +1,8 @@
+17/11/2016
+----------
+2011-12 missing eniaios_diorismwn_11, triantamino_11, eikositetramino_11
+
+
 16/11/2016
 ----------
 Code polish parser.py 2012 html only tables loop    

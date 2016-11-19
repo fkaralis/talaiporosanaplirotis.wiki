@@ -1,6 +1,6 @@
 17/11/2016
 ----------
-2011-12 missing eniaios_diorismwn_11, triantamino_11, eikositetramino_11
+parser.py fix: only html tables in categories eniaios_diorismwn, triantamino, eikositetramino, 2012 and back   
 
 
 16/11/2016

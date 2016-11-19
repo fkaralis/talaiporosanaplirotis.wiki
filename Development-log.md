@@ -1,6 +1,7 @@
 17/11/2016
 ----------
-parser.py fix: only html tables in categories eniaios_diorismwn, triantamino, eikositetramino, 2012 and back   
+parser.py fix: only html tables in categories eniaios_diorismwn, triantamino, eikositetramino, 2012 and back    
+Downloaded 2011-2012 missing tables and 2010-2011    
 
 
 16/11/2016

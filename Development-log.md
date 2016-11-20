@@ -1,3 +1,9 @@
+20/11/2016
+----------
+Downloaded up to 2005-2006. Two last years different format.   
+TODO pmav's refactor branch   
+
+
 19/11/2016
 ----------
 parser.py fix: only html tables in categories eniaios_diorismwn, triantamino, eikositetramino, 2012 and back    

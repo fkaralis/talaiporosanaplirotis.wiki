@@ -1,3 +1,11 @@
+21/11/2016
+----------
+Downloaded 2004-5 and 2003 4 Finished ALL   
+mydev local branch contains parser.py modifications for earlier years    
+TODO merge (refactor branch?)    
+TODO polish eidikothtes in DB     
+
+
 20/11/2016
 ----------
 Downloaded up to 2005-2006. Two last years different format.   

@@ -3,9 +3,11 @@
 working in local scripts/    
 Scripted real_eidikothtes and kladoi (2016-17) in DB     
 ISSUE how to find table if smea?? (klados smea and klados genikhs---> same eidikothta)    
-solution1: guide query via consecutive selections-> sx.etos > kathgoria (genikh/smea/moysika etc) > klados > hmeromhnia    
-solution2: restructure (part of) DB..   
-TODO 20-21/11 TODOs
+solution1: guide user query via consecutive selections-> sx.etos > kathgoria (genikh/smea/moysika etc) > klados > hmeromhnia    
+solution2: restructure (part of) DB. User-> sx.etos > types klados--ajax--selects > hmeromhnia    
+
+TODO mydev branch .gitignore remove scripts/    
+TODO 20-21/11 TODOs   
 
 21/11/2016
 ----------

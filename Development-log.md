@@ -3,11 +3,15 @@
 merged mydev into refactor, Fixed conflict in parse link only html tables if-condition   
 merged refactor into master, Fixed self. missing before suffix var in parse line 34   
 added Klados, Real_eidikothta to model     
-added kladoi.py, real_edikothtes.py to db/scripts/    
+added kladoi.py, real_edikothtes.py to scripts/    
 
 
 Introducing Flask (following tutorial)     
-moved all non-flask to e-aitisi_scraper/     
+moved all non-flask to e-aitisi_scraper/   
+
+working on mydev2: e-aitisi_scraper/eidikothtes2real.py   
+comparing real_eidikothta letters, number(firstlast) with eidikothta  
+ok when simple, problem when complex 04.03, 12.08 etc   
 
 
 23/11/2016

@@ -1,3 +1,10 @@
+27/11/2016
+----------
+merged mydev into refactor, Fixed conflict in parse link only html tables if-condition   
+merged refactor into master, Fixed self. missing before suffix var in parse line 34   
+TODO manage merge scripts/test   
+
+
 23/11/2016
 ----------
 working in local scripts/ 

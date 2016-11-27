@@ -4,7 +4,10 @@ merged mydev into refactor, Fixed conflict in parse link only html tables if-con
 merged refactor into master, Fixed self. missing before suffix var in parse line 34   
 added Klados, Real_eidikothta to model     
 added kladoi.py, real_edikothtes.py to db/scripts/    
-all good, it seems   
+
+
+Introducing Flask (following tutorial)     
+moved all non-flask to e-aitisi_scraper/     
 
 
 23/11/2016

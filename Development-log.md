@@ -1,3 +1,11 @@
+28/11/2016
+----------
+on mydev2: e-aitisi_scraper/eidikothtes2real.py   
+fixed all DE, TE, PE except change (TODO maual)   
+remains Eidikothtes orosmithiwn moysikh and Fysikh agwgh   
+TODO delete column lektiko_real_eidikothtas from Eidikothta   
+
+
 27/11/2016
 ----------
 merged mydev into refactor, Fixed conflict in parse link only html tables if-condition   

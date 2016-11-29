@@ -1,6 +1,6 @@
 28/11/2016
 ----------
-on mydev2: e-aitisi_scraper/eidikothtes2real.py   
+on mydev2: e-aitisi_scraper/eidikothtes2real.py local   
 fixed all DE, TE, PE except change (TODO maual)   
 remains Eidikothtes orosmithiwn moysikh and Fysikh agwgh   
 TODO delete column lektiko_real_eidikothtas from Eidikothta   

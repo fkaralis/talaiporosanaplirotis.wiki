@@ -9,6 +9,8 @@ Remains, but not solvable right now, perhaps not important:
 oloimera 2005 > 8etraikh agwgh (PE32, 18.41), eikastika (PE08, 12.02, 18.01, 18.26, 18.27, 18.28, 18.29)    
 kataggelies, diagrafentes, AVLONAS, etc    
 
+Ready to continue Flasking    
+
 28/11/2016
 ----------
 on mydev2: e-aitisi_scraper/eidikothtes2real.py local   

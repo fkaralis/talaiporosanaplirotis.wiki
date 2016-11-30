@@ -1,6 +1,6 @@
 30/11/2016
 ----------
-on mydev2: scripted ALL eidikothtes real_eidikothta_id's    
+on mydev2: scripted ALL eidikothtes to real_eidikothtes    
 except kataggelia etc, (doesnt matter)   
 
 Decisions: All oromisthioi mousika (pe16 and te16)  --> real_eidikothta 27 (PE16.01 MOYSIKHS)    

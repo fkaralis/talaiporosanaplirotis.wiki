@@ -1,3 +1,13 @@
+30/11/2016
+----------
+on mydev2: scripted ALL eidikothtes real_eidikothta_id's    
+except kataggelia etc, (doesnt matter)   
+
+Decisions: All oromisthioi mousika (pe16 and te16)  --> real_eidikothta 27 (PE16.01 MOYSIKHS)    
+All oromisthioi topika grafeia fysikhs agwghs to real_eidikothta 16 (PE11 FYSIKHS AGWGHS)    
+
+Remains, but not solvable right now, oloimera 2005: 8etraikh agwgh (PE32, 18.41), eikastika (PE08, 12.02, 18.01, 18.26, 18.27, 18.28, 18.29)    
+
 28/11/2016
 ----------
 on mydev2: e-aitisi_scraper/eidikothtes2real.py local   

@@ -1,3 +1,9 @@
+14/12/2016
+----------
+Flasked app to incl;uding SQLAlchemy and DBs    
+play with bootstrap ?? or coninue flasking??   
+
+
 30/11/2016
 ----------
 on mydev2: scripted ALL eidikothtes to real_eidikothtes    

@@ -1,3 +1,9 @@
+26/12/2016
+----------
+TODO complete index.html for the rest of Select Fileds (klados, hmeromhnia)     
+TODO proceed to fixing project structure (tutorial ch. 7)   
+
+
 14/12/2016
 ----------
 Flasked app to incl;uding SQLAlchemy and DBs    

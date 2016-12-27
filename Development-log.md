@@ -1,3 +1,9 @@
+27/12/2016
+----------
+doing select fields.   
+problem no Kladoi in Pinakas...   
+
+
 26/12/2016
 ----------
 TODO complete index.html for the rest of Select Fileds (klados, hmeromhnia)     

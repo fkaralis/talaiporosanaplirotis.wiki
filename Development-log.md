@@ -1,3 +1,10 @@
+10/1/2017
+---------
+ok pinakas.klados_id    
+problem smea_anap_13_B ..no thtere    
+TODO delete Eidikothta from base   
+
+
 27/12/2016
 ----------
 doing select fields.   
@@ -6,7 +13,7 @@ problem no Kladoi in Pinakas...
 
 26/12/2016
 ----------
-TODO complete index.html for the rest of Select Fileds (klados, hmeromhnia)     
+TODO complete index.html for the rest of Select Fileds (klados, hmeromhnia) DONE       
 TODO proceed to fixing project structure (tutorial ch. 7)   
 
 

@@ -1,7 +1,7 @@
 10/1/2017
 ---------
 ok pinakas.klados_id    
-problem smea_anap_13_B ..no thtere    
+problem smea_anap_13_B ..not there    
 TODO delete Eidikothta from base   
 
 

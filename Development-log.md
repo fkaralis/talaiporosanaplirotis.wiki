@@ -1,7 +1,8 @@
 10/1/2017
 ---------
 ok pinakas.klados_id    
-problem smea_anap_13_B ..not there    
+fetching tables OK   
+problem SMEA 12-13 and 13-14 have to JS fields for normal, noim , braille etc     
 TODO delete Eidikothta from base   
 
 

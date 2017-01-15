@@ -2,8 +2,8 @@
 ---------
 ok pinakas.klados_id    
 fetching tables OK   
-problem SMEA 12-13 and 13-14 have to JS fields for normal, noim , braille etc     
-TODO delete Eidikothta from base  DONE   
+TODO SMEA 12-13 and 13-14 have to JS fields for normal, noim , braille etc     
+DONE delete Eidikothta from base       
 TODO form details (first value, re-select/fill etc)   
 
 
@@ -15,7 +15,7 @@ problem no Kladoi in Pinakas...
 
 26/12/2016
 ----------
-TODO complete index.html for the rest of Select Fileds (klados, hmeromhnia) DONE       
+DONE complete index.html for the rest of Select Fileds (klados, hmeromhnia)          
 TODO proceed to fixing project structure (tutorial ch. 7)   
 
 
@@ -43,7 +43,7 @@ Ready to continue Flasking
 on mydev2: e-aitisi_scraper/eidikothtes2real.py local   
 fixed all DE, TE, PE except change (TODO maual)   
 remains Eidikothtes orosmithiwn moysikh and Fysikh agwgh   
-TODO delete column lektiko_real_eidikothtas from Eidikothta   
+DONE delete column lektiko_real_eidikothtas from Eidikothta   
 
 
 27/11/2016

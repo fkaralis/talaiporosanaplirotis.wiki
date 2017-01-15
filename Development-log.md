@@ -3,7 +3,7 @@
 ok pinakas.klados_id    
 fetching tables OK   
 problem SMEA 12-13 and 13-14 have to JS fields for normal, noim , braille etc     
-TODO delete Eidikothta from base  
+TODO delete Eidikothta from base  DONE   
 TODO form details (first value, re-select/fill etc)   
 
 

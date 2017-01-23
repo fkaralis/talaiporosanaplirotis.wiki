@@ -1,3 +1,8 @@
+23/1/2017
+---------
+TODO tables for: smeae pinakes, smeae kathgories, mousika organa, athlimata, perioxes oromisthiwn   
+
+
 10/1/2017
 ---------
 ok pinakas.klados_id    

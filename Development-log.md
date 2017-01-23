@@ -1,6 +1,7 @@
 23/1/2017
 ---------
-TODO tables for: smeae pinakes, smeae kathgories, mousika organa, athlimata, perioxes oromisthiwn   
+TODO add tables for: smeae pinakes, smeae kathgories, mousika organa, athlimata, perioxes oromisthiwn    
+TODO modify pinakas: add columns smeae pinakas, smeae kathgoria, mousiko organo, athlima, perioxh oromisthiou    
 
 
 10/1/2017

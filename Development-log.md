@@ -1,16 +1,24 @@
+26/1/2017
+---------
+finished pinakas.smeae, athlimata, mousiko_organo, perioxh     
+TODO index.html for subcategories    
+TODO remove hmeromhnia 101010 when there..(and: hmeromhnia when no hmermomhnia??)  
+TODO rename file before download    
+
+
 23/1/2017
 ---------
-TODO add tables for: smeae pinakes, smeae kathgories, mousika organa, athlimata, perioxes oromisthiwn    
-TODO modify pinakas: add columns smeae pinakas, smeae kathgoria, mousiko organo, athlima, perioxh oromisthiou    
+DONE add tables for: smeae pinakes, smeae kathgories, mousika organa, athlimata, perioxes oromisthiwn    
+DONE modify pinakas: add columns smeae pinakas, smeae kathgoria, mousiko organo, athlima, perioxh oromisthiou    
 
 
 10/1/2017
 ---------
 ok pinakas.klados_id    
 fetching tables OK   
-TODO SMEA 12-13 and 13-14 have to JS fields for normal, noim , braille etc     
+not TODO SMEA 12-13 and 13-14 have to JS fields for normal, noim , braille etc     
 DONE delete Eidikothta from base       
-TODO form details (first value, re-select/fill etc)   
+DONE form details (first value, re-select/fill etc)   
 
 
 27/12/2016

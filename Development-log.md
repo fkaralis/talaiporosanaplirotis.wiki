@@ -1,4 +1,4 @@
-27/1/2017
+28/1/2017
 ---------
 restructured project according to flasky ch.7    
 introduced testing, migrations (TODO </alembic problem on upgrade)    

@@ -1,6 +1,6 @@
 28/1/2017
 ---------
-restructured project according to flasky ch.7    
+restructured project according to flasky ch.7 (branch restructure)   
 introduced testing, migrations (TODO </alembic problem on upgrade)    
 
 

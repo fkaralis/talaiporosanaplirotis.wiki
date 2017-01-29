@@ -1,3 +1,9 @@
+27/1/2017
+---------
+restructured project according to flasky ch.7    
+introduced testing, migrations (TODO </alembic problem on upgrade)    
+
+
 26/1/2017
 ---------
 finished pinakas.smeae, athlimata, mousiko_organo, perioxh     
@@ -30,7 +36,7 @@ problem no Kladoi in Pinakas...
 26/12/2016
 ----------
 DONE complete index.html for the rest of Select Fileds (klados, hmeromhnia)          
-TODO proceed to fixing project structure (tutorial ch. 7)   
+DONE proceed to fixing project structure (tutorial ch. 7)   
 
 
 14/12/2016

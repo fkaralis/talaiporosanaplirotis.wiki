@@ -1,3 +1,9 @@
+29/1/2017
+---------
+added new fields to form views index     
+make index: sxol etos->kathgoria->find which fields to show/enable (hmeromhnia included)->klados etc ..    
+
+
 28/1/2017
 ---------
 restructured project according to flasky ch.7 (branch restructure)   

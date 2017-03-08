@@ -1,3 +1,10 @@
+8/3/2017
+--------
+TODO error pages ?      
+ask about setting email etc       
+TODO e-aitisi-scrapping (eniaiosd, mous orom)      
+
+
 29/1/2017
 ---------
 added new fields to form views index     

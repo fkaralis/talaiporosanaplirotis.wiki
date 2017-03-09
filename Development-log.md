@@ -1,7 +1,7 @@
 8/3/2017
 --------
 TODO error pages ?      
-ask about setting email etc       
+ask about setting email, prints etc      
 TODO e-aitisi-scrapping (eniaiosd, mous orom)      
 
 

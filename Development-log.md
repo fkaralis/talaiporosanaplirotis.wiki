@@ -2,7 +2,8 @@
 ---------
 clone https://github.com/fkaralis/talaiporosanaplirotis.git    
 **copy talaiporosanaplirotis.sqlite in /talaiporosanaplirotis/e-aitisi_scraper    
-**copy /data folder in /talaiporosanaplirotis/app/static/    
+**copy /data folder in /talaiporosanaplirotis/app/static/  
+  
 in talaiporosanaplirotis/    
 - create and activate virtualenv   
 - install dependencies from requirements.txt    

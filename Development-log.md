@@ -16,7 +16,7 @@ in talaiporosanaplirotis/
 --------
 DONE error pages ?      
 ?? setting email, prints etc      
-TODO e-aitisi-scrapping (eniaiosd, mous orom)      
+DONE e-aitisi-scrapping (eniaiosd, mous orom)      
 
 
 29/1/2017

@@ -7,6 +7,7 @@ in talaiporosanaplirotis/
 - create and activate virtualenv   
 - install dependencies from requirements.txt    
 - python3 manage.py runserver --host 0.0.0.0   
+
 -- > @localhost:5000    
 
 
